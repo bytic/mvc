@@ -33,7 +33,7 @@ class MvcServiceProvider extends BaseBootableServiceProvider
     /**
      * @return ModulesManager
      */
-    protected function createModulesProvider()
+    protected function createModulesProvider(): ModulesManager
     {
         if ($this->getContainer()->has(Modules::class)) {
             return $this->getContainer()->get(Modules::class);
