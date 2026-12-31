@@ -19,7 +19,7 @@ class UrlTransformer
      * @param Request $request
      * @return UrlTransformer
      */
-    public static function from(Request $request = null)
+    public static function from(?Request $request = null)
     {
         $transformer = new self($request);
         return $transformer;
@@ -58,7 +58,7 @@ class UrlTransformer
      * UrlTransformer constructor.
      * @param Request|null $request
      */
-    protected function __construct(Request $request = null)
+    protected function __construct(?Request $request = null)
     {
         $this->request = $request ? $request : request();
     }
